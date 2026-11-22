@@ -1,8 +1,9 @@
 import { Link } from "react-router-dom";
-import { InstagramLogoIcon, LinkedInLogoIcon, GitHubLogoIcon } from '@radix-ui/react-icons';
+import { LinkedInLogoIcon, GitHubLogoIcon } from '@radix-ui/react-icons';
 import HeroPic from '/about/jaz.jpg';
 import { Button } from "./button";
 import { motion } from "framer-motion";
+import PogoStick from "./pogostick"
 
 const Hero = () => {
     return (
@@ -10,6 +11,7 @@ const Hero = () => {
             {/* Text intro */}
             <div className="w-full lg:w-1/3 text-center lg:text-left">
                 <p className="text-3xl lg:text-4xl mb-3 text-black font-mono">i'm</p>
+                <PogoStick hops={10} />
                 <h1 className="text-5xl sm:text-6xl font-mono tracking-tight">
                     <motion.span
                         initial={{ width: 0 }}
@@ -37,9 +39,9 @@ const Hero = () => {
             <div className="w-full lg:w-1/3 text-center lg:text-left">
                 <p className="text-3xl lg:text-4xl mb-4 font-mono text-black underline"><strong>about me</strong></p>
                 <p className="text-lg lg:text-xl text-black font-mono">
-                    I'm a second-year Computer Science major at Johns Hopkins University💙,
+                    I'm a third-year Computer Science major at Johns Hopkins University💙,
                     minoring in Writing Seminars and Computer Integrated Surgery.
-                    Currently interested in app development, AI agents, and medical devices.
+                    Currently interested in mobile app development, product management, and medical devices.
                 </p>
                 <Link to="/about">
                     <Button className="px-10 py-2 my-3 rounded-full font-mono hover:bg-white hover:text-black">
@@ -48,9 +50,6 @@ const Hero = () => {
                 </Link>
 
                 <div className="flex justify-center lg:justify-start mt-6 space-x-4 cursor-pointer">
-                    <Link to="https://www.instagram.com/jjazminerice/">
-                        <InstagramLogoIcon width={40} height={40} className="border-2 hover:border-indigo-800 rounded-full" color="black" />
-                    </Link>
                     <Link to="https://www.linkedin.com/in/jazmine-le-t/">
                         <LinkedInLogoIcon width={40} height={40} className="border-2 hover:border-indigo-800 rounded-full" color="black" />
                     </Link>

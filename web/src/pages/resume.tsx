@@ -1,13 +1,10 @@
-import Footer from "@/components/ui/footer";
-import Sidebar from "@/components/ui/sidebar";
+import Layout from "@/components/ui/layout";
 
 function Resume() {
   return (
-    <div className="bg-blue-300">
-        <Sidebar/>
-        <div>Resume</div>
-        <Footer/>
-    </div>
+    <Layout>
+      <div>Resume</div>
+    </Layout>
   );
 }
 

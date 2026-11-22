@@ -3,7 +3,7 @@ import { LinkedInLogoIcon } from '@radix-ui/react-icons';
 
 const Footer = () => {
   return (
-    <div className="flex justify-center items-center gap-4 bg-black text-white font-mono py-10">
+    <div className="flex justify-center items-center gap-5 bg-black text-white font-mono flex-wrap px-6 py-12 text-center">
       
       &copy; 2026 jazmine le
       <Link to="https://www.linkedin.com/in/jazmine-le-t/">

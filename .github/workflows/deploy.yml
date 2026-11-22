@@ -20,67 +20,39 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4.1.6
+        uses: actions/checkout@v5
         with:
           sparse-checkout: "web"
           sparse-checkout-cone-mode: false
 
       - name: Move files in the "web" folder to the root
         run: |
-          ls -lah
           shopt -s dotglob
           mv web/* .
           rm -rf web
-          ls -lah
 
-      - name: Detect package manager
-        id: detect-package-manager
-        run: |
-          if [ -f "${{ github.workspace }}/pnpm-lock.yaml" ]; then
-            echo "::set-output name=manager::pnpm"
-            echo "::set-output name=command::install"
-            echo "::set-output name=runner::pnpx --no-install"
-            exit 0
-          elif [ -f "${{ github.workspace }}/yarn.lock" ]; then
-            echo "::set-output name=manager::yarn"
-            echo "::set-output name=command::install"
-            echo "::set-output name=runner::yarn"
-            exit 0
-          elif [ -f "${{ github.workspace }}/package-lock.json" ]; then
-            echo "::set-output name=manager::npm"
-            echo "::set-output name=command::ci"
-            echo "::set-output name=runner::npx --no-install"
-            exit 0
-          else
-            echo "Unable to determine package manager"
-            exit 1
-          fi
-
+      # Uses the exact pnpm version from "packageManager" in package.json,
+      # so a new pnpm release can't break the build.
       - name: Install pnpm
-        if: steps.detect-package-manager.outputs.manager == 'pnpm'
-        run: npm install -g pnpm
-
-      - name: Install yarn
-        if: steps.detect-package-manager.outputs.manager == 'yarn'
-        run: npm install -g yarn
+        uses: pnpm/action-setup@v4
 
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
-          node-version: "latest"
-          cache: ${{ steps.detect-package-manager.outputs.manager }}
+          node-version: "lts/*"
+          cache: pnpm
 
       - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5.0.0
+        uses: actions/configure-pages@v5
 
       - name: Install dependencies
-        run: ${{ steps.detect-package-manager.outputs.manager }} ${{ steps.detect-package-manager.outputs.command }}
+        run: pnpm install --frozen-lockfile
 
       - name: Build with Vite
-        run: ${{ steps.detect-package-manager.outputs.manager }} run build
+        run: pnpm run build
 
       - name: Upload GitHub Pages artifact
-        uses: actions/upload-pages-artifact@v3.0.1
+        uses: actions/upload-pages-artifact@v4
         with:
           path: ./dist
 
@@ -93,4 +65,4 @@ jobs:
     steps:
       - name: Deploy GitHub Pages site
         id: deployment
-        uses: actions/deploy-pages@v4.0.5
+        uses: actions/deploy-pages@v4

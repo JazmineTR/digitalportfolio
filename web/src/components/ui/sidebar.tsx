@@ -18,7 +18,7 @@ const Sidebar = () => {
         <Link to="/about"   className="text-black font-mono underline hover:bg-white rounded-full px-4 py-2 text-lg lg:text-xl">about</Link>
         <Link to="/writings" className="text-black font-mono underline hover:bg-white rounded-full px-4 py-2 text-lg lg:text-xl">writings</Link>
         <a
-          href="resume.pdf"
+          href="Jazmine_Le_Resume.pdf"
           target="_blank"
           rel="noopener noreferrer"
           className="text-black font-mono underline hover:bg-white rounded-full px-4 py-2 text-lg lg:text-xl"
@@ -43,7 +43,7 @@ const Sidebar = () => {
           <Link to="/about"   onClick={() => setMenuOpen(false)} className="text-black font-mono underline text-xl py-1">about</Link>
           <Link to="/writings" onClick={() => setMenuOpen(false)} className="text-black font-mono underline text-xl py-1">writings</Link>
           <a
-            href="resume.pdf"
+            href="Jazmine_Le_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => setMenuOpen(false)}

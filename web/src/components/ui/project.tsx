@@ -5,22 +5,27 @@ const activities = [
   {
     title: "Watching Law & Order: SVU 👩🏻‍⚖️",
     description:
-      "Fun fact: I'm currently up to date on all 27 seasons of the show\nFavorite episode: 'Ghost' - Season 6, Episode 16",
+      "Fun fact: I'm currently up to date on all 28 seasons of the show\nFavorite episode: 'Ghost' - Season 6, Episode 16",
   },
    {
     title: "Getting Boba🧋",
     description:
-      "I am a boba consumer.\nFun facts: I've made my own boba from scratch once and want to visit all 50 states for boba (currently at 8/50)",
+      "I am a boba connoisseur.\nFun facts: I've made my own boba from scratch once and want to visit all 50 states for boba (currently at 10/50)",
   },
   {
-    title: "Exercise 🥋",
+    title: "PogoSticking",
     description:
-      "Jiu-jitsu and pilates are what I've been into recently. Did jiu jitsu for 2 years, took a long break and am back.",
+    "",
   },
   {
     title: "Cooking🍳and Baking 🍰",
     description:
       "Favorite thing to cook: Vietnamese savory crepe (Banh xeo)\nFavorite thing to bake: Strawberry Cheesecake",
+  },
+  {
+    title: "Paper Making",
+    description:
+    "am currently in a course on paper making where every Friday, I go to make paper or make things out of paper. So far, made a paper vest! Page coming soon!",
   },
 ];
 

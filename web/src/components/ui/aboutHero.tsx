@@ -20,9 +20,9 @@ const AboutHero = () => {
                 <p className="text-lg lg:text-xl text-black font-mono">
                     Hey! I'm <strong>Jazmine Trinh Le</strong>, I prefer to be referred as{" "}
                     <strong className="underline">Jazmine Trinh</strong> but legally{" "}
-                    <strong>Jazmine Le</strong>. I'm a second-year Computer Science major at Johns
+                    <strong>Jazmine Le</strong>. I'm a third-year Computer Science major at Johns
                     Hopkins University, minoring in Writing Seminars and Computer Integrated Surgery.
-                    I'm looking for a role in software engineering, testing, and perhaps to get
+                    I'm looking for a role in software engineering, or product management, and perhaps to get
                     involved with medical devices in the future.
                 </p>
             </div>

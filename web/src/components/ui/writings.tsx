@@ -60,7 +60,7 @@ export default function PoemOrganizer() {
       </div>
 
       {/* Poems Grid */}
-      <div className="grid gap-5 grid-cols-2 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-3 sm:gap-5 grid-cols-2 sm:grid-cols-2 lg:grid-cols-3">
         <AnimatePresence>
           {filteredPoems.map((poem) => (
             <motion.div

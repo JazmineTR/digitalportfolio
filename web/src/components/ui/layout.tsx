@@ -6,7 +6,7 @@ import Footer from "./footer";
 // always sits at the bottom, even on pages with little content.
 const Layout = ({ children }: { children: ReactNode }) => {
   return (
-    <div className="relative isolate flex min-h-screen flex-col bg-blue-300 overflow-x-hidden">
+    <div className="relative isolate flex min-h-screen min-h-dvh flex-col bg-blue-300 overflow-x-hidden">
       <Sidebar />
       <main className="flex-1">{children}</main>
       <Footer />

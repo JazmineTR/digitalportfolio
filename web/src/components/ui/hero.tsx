@@ -7,12 +7,12 @@ import PogoStick from "./pogostick"
 
 const Hero = () => {
     return (
-        <section className="flex flex-col lg:flex-row justify-around items-center p-6 lg:p-10 gap-8 lg:gap-10 text-white">
+        <section className="flex flex-col lg:flex-row justify-around items-center p-6 lg:p-10 gap-8 lg:gap-10 text-white max-w-screen-2xl mx-auto">
             {/* Text intro */}
-            <div className="w-full lg:w-1/3 text-center lg:text-left">
+            <div className="w-full lg:flex-1 lg:min-w-0 text-center lg:text-left">
                 <p className="text-3xl lg:text-4xl mb-3 text-black font-mono">i'm</p>
                 <PogoStick hops={10} />
-                <h1 className="text-5xl sm:text-6xl font-mono tracking-tight">
+                <h1 className="text-4xl ssm:text-5xl sm:text-6xl lg:text-4xl xl:text-5xl 2xl:text-6xl font-mono tracking-tight">
                     <motion.span
                         initial={{ width: 0 }}
                         animate={{ width: "100%" }}
@@ -27,7 +27,7 @@ const Hero = () => {
             </div>
 
             {/* Profile picture */}
-            <div className="w-48 sm:w-64 lg:w-1/3 flex-shrink-0">
+            <div className="w-48 sm:w-64 lg:w-72 xl:w-80 flex-shrink-0">
                 <img
                     src={HeroPic}
                     alt="Jazmine Trinh"
@@ -36,7 +36,7 @@ const Hero = () => {
             </div>
 
             {/* About blurb */}
-            <div className="w-full lg:w-1/3 text-center lg:text-left">
+            <div className="w-full lg:flex-1 lg:min-w-0 text-center lg:text-left">
                 <p className="text-3xl lg:text-4xl mb-4 font-mono text-black underline"><strong>about me</strong></p>
                 <p className="text-lg lg:text-xl text-black font-mono">
                     I'm a third-year Computer Science major at Johns Hopkins University💙,

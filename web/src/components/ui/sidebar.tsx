@@ -6,9 +6,9 @@ const Sidebar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <nav className="flex items-center justify-between px-6 py-5 lg:px-10">
+    <nav className="relative z-50 flex items-center justify-between px-6 py-5 lg:px-10">
       {/* Logo */}
-      <a href="#" className="text-black font-mono text-2xl lg:text-3xl tracking-wider">
+      <a href="#" className="text-black font-mono text-xl ssm:text-2xl lg:text-3xl tracking-wider whitespace-nowrap">
         jazmine trinh
       </a>
 
@@ -38,7 +38,7 @@ const Sidebar = () => {
 
       {/* Mobile dropdown menu */}
       {menuOpen && (
-        <div className="absolute top-16 left-0 right-0 z-50 bg-blue-300 flex flex-col items-start px-6 py-4 gap-3 shadow-md sm:hidden">
+        <div className="absolute top-full left-0 right-0 z-50 bg-blue-300 flex flex-col items-start px-6 py-4 gap-3 shadow-md sm:hidden">
           <Link to="/"        onClick={() => setMenuOpen(false)} className="text-black font-mono underline text-xl py-1">home</Link>
           <Link to="/about"   onClick={() => setMenuOpen(false)} className="text-black font-mono underline text-xl py-1">about</Link>
           <Link to="/writings" onClick={() => setMenuOpen(false)} className="text-black font-mono underline text-xl py-1">writings</Link>

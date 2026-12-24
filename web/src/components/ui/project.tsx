@@ -31,7 +31,7 @@ const activities = [
 
 export default function BeyondSchoolSection() {
   return (
-    <section className="w-full py-10 px-6 bg-blue-200">
+    <section className="w-full py-10 px-4 sm:px-6 bg-blue-200">
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -44,7 +44,7 @@ export default function BeyondSchoolSection() {
         </h2>
 
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {activities.map((item, index) => (
             <motion.div
               key={item.title}
